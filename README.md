@@ -11,11 +11,11 @@
 Аддоны:
 - [LibreAlchemyV2](https://github.com/Alfa-ao/LibreAlchemyV2) ([Download](https://github.com/Alfa-ao/LibreAlchemyV2/releases/latest)) [05.12] - Аддон для помощи в Алхимии.
 - [AA_AvatarDamageAlert](https://github.com/Alfa-ao/AA_AvatarDamageAlert) ([Download](https://github.com/Alfa-ao/AA_AvatarDamageAlert/releases/latest)) [06.12] - Аддон уведомляет когда вас атакуют противники.
-- [Console](https://github.com/Alfa-ao/Console) ([Download](https://github.com/Alfa-ao/Console/releases/latest)) - Консольное окно для вывода любой информации.
+- [Console](https://github.com/Alfa-ao/Console) ([Download](https://github.com/Alfa-ao/Console/releases/latest)) [06.12] - Консольное окно для вывода любой информации.
 
 Библиотеки / Инструменты:
 - [DnDManager](https://github.com/Alfa-ao/DnDManager) ([Download](https://github.com/Alfa-ao/DnDManager/releases/latest)) [06.12] - Менеджер Drag&Drop по перетаскиванию / растягиванию окон (Виджеты).
-- [var_dump](https://github.com/Alfa-ao/var_dump) ([Download](https://github.com/Alfa-ao/var_dump/releases/latest)) - Инструмент отладки для вывода структурированной информации о переменных.
+- [var_dump](https://github.com/Alfa-ao/var_dump) ([Download](https://github.com/Alfa-ao/var_dump/releases/latest)) [06.12] - Инструмент отладки для вывода структурированной информации о переменных.
 - [Enum](https://github.com/Alfa-ao/Enum) ([Download](https://github.com/Alfa-ao/Enum/releases/latest)) - Фабрика для создания перечислений - Enum.
 - [ForgePackage](https://github.com/Alfa-ao/ForgePackage) ([Download](https://github.com/Alfa-ao/ForgePackage/releases/latest)) - Консольный менеджер зависимостей для аддонов.
 - [DebugService](https://github.com/Alfa-ao/DebugService) ([Download](https://github.com/Alfa-ao/DebugService/releases/latest)) [06.12] - Сервис для управления отладочным логированием аддона.

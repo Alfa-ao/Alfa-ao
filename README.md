@@ -5,7 +5,7 @@
 </picture>
 
 
-- [Allods-lua-api-docs](https://alfa-ao.github.io/allods-lua-api-docs/) [05.12] - Документация Lua Api по игре Аллоды Онлайн.
+- [Allods-lua-api-docs](https://alfa-ao.github.io/allods-lua-api-docs/) [10.12] - Документация Lua Api по игре Аллоды Онлайн.
 - [Kurs_kri](https://alfa-ao.github.io/Kurs_kri/) - Курс кристаллов за 2024 - 2026 годы.
 
 Аддоны:

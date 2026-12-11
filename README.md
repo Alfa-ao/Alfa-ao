@@ -9,9 +9,11 @@
 - [Kurs_kri](https://alfa-ao.github.io/Kurs_kri/) - Курс кристаллов за 2024 - 2026 годы.
 
 Аддоны:
-- [LibreAlchemyV2](https://github.com/Alfa-ao/LibreAlchemyV2) ([Download](https://github.com/Alfa-ao/LibreAlchemyV2/releases/latest)) [05.12] - Аддон для помощи в Алхимии.
+
 - [AA_AvatarDamageAlert](https://github.com/Alfa-ao/AA_AvatarDamageAlert) ([Download](https://github.com/Alfa-ao/AA_AvatarDamageAlert/releases/latest)) [06.12] - Аддон уведомляет когда вас атакуют противники.
 - [Console](https://github.com/Alfa-ao/Console) ([Download](https://github.com/Alfa-ao/Console/releases/latest)) [06.12] - Консольное окно для вывода любой информации.
+- [EasyMountFeed](https://github.com/Alfa-ao/EasyMountFeed) ([Download](https://github.com/Alfa-ao/EasyMountFeed/releases/latest)) [11.12] - Автоматическое кормление маунта / брони.
+- [LibreAlchemyV2](https://github.com/Alfa-ao/LibreAlchemyV2) ([Download](https://github.com/Alfa-ao/LibreAlchemyV2/releases/latest)) [05.12] - Аддон для помощи в Алхимии.
 
 Библиотеки / Инструменты:
 - [DnDManager](https://github.com/Alfa-ao/DnDManager) ([Download](https://github.com/Alfa-ao/DnDManager/releases/latest)) [06.12] - Менеджер Drag&Drop по перетаскиванию / растягиванию окон (Виджеты).

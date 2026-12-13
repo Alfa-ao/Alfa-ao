@@ -5,7 +5,7 @@
 </picture>
 
 
-- [Allods-lua-api-docs](https://alfa-ao.github.io/allods-lua-api-docs/) [12.12] - Документация Lua Api по игре Аллоды Онлайн.
+- [Allods-lua-api-docs](https://alfa-ao.github.io/allods-lua-api-docs/) [13.12] - Документация Lua Api по игре Аллоды Онлайн.
 - [Kurs_kri](https://alfa-ao.github.io/Kurs_kri/) - Курс кристаллов за 2024 - 2026 годы.
 
 Аддоны:
@@ -21,5 +21,5 @@
 - [DnDManager](https://github.com/Alfa-ao/DnDManager) ([Download](https://github.com/Alfa-ao/DnDManager/releases/latest)) [06.12] - Менеджер Drag&Drop по перетаскиванию / растягиванию окон (Виджеты).
 - [Enum](https://github.com/Alfa-ao/Enum) ([Download](https://github.com/Alfa-ao/Enum/releases/latest)) - Фабрика для создания перечислений - Enum.
 - [ForgePackage](https://github.com/Alfa-ao/ForgePackage) ([Download](https://github.com/Alfa-ao/ForgePackage/releases/latest)) - Консольный менеджер зависимостей для аддонов.
-- [var_dump](https://github.com/Alfa-ao/var_dump) ([Download](https://github.com/Alfa-ao/var_dump/releases/latest)) [06.12] - Инструмент отладки для вывода структурированной информации о переменных.
+- [var_dump](https://github.com/Alfa-ao/var_dump) ([Download](https://github.com/Alfa-ao/var_dump/releases/latest)) [13.12] - Инструмент отладки для вывода структурированной информации о переменных.
 - [WidgetTree](https://github.com/Alfa-ao/WidgetTree) ([Download](https://github.com/Alfa-ao/WidgetTree/releases/latest)) - Простая как пробка библиотека для вывода дерева виджетов [имя (тип)].

@@ -17,9 +17,10 @@
 
 Библиотеки / Инструменты:
 
-- [DebugService](https://github.com/Alfa-ao/DebugService) ([Download](https://github.com/Alfa-ao/DebugService/releases/latest)) [11.12] - Сервис для управления отладочным логированием аддона.
-- [DnDManager](https://github.com/Alfa-ao/DnDManager) ([Download](https://github.com/Alfa-ao/DnDManager/releases/latest)) [06.12] - Менеджер Drag&Drop по перетаскиванию / растягиванию окон (Виджеты).
-- [Enum](https://github.com/Alfa-ao/Enum) ([Download](https://github.com/Alfa-ao/Enum/releases/latest)) - Фабрика для создания перечислений - Enum.
+- [DebugService](https://github.com/Alfa-ao/DebugService) ([Download](https://github.com/Alfa-ao/DebugService/releases/latest)) [17.12] - Сервис для управления отладочным логированием аддона.
+- [DnDManager](https://github.com/Alfa-ao/DnDManager) ([Download](https://github.com/Alfa-ao/DnDManager/releases/latest)) [17.12] - Менеджер Drag&Drop по перетаскиванию / растягиванию окон (Виджеты).
+- [Enum](https://github.com/Alfa-ao/Enum) ([Download](https://github.com/Alfa-ao/Enum/releases/latest)) [17.12] - Фабрика для создания перечислений - Enum.
 - [ForgePackage](https://github.com/Alfa-ao/ForgePackage) ([Download](https://github.com/Alfa-ao/ForgePackage/releases/latest)) [17.12] - Консольный менеджер зависимостей для аддонов.
-- [var_dump](https://github.com/Alfa-ao/var_dump) ([Download](https://github.com/Alfa-ao/var_dump/releases/latest)) [13.12] - Инструмент отладки для вывода структурированной информации о переменных.
-- [WidgetTree](https://github.com/Alfa-ao/WidgetTree) ([Download](https://github.com/Alfa-ao/WidgetTree/releases/latest)) - Простая как пробка библиотека для вывода дерева виджетов [имя (тип)].
+- [SyntaxHighlighter](https://github.com/Alfa-ao/SyntaxHighlighter) ([Download](https://github.com/Alfa-ao/SyntaxHighlighter/releases/latest)) [17.12] - Токенизатор.
+- [var_dump](https://github.com/Alfa-ao/var_dump) ([Download](https://github.com/Alfa-ao/var_dump/releases/latest)) [17.12] - Инструмент отладки для вывода структурированной информации о переменных.
+- [WidgetTree](https://github.com/Alfa-ao/WidgetTree) ([Download](https://github.com/Alfa-ao/WidgetTree/releases/latest)) [17.12] - Простая как пробка библиотека для вывода дерева виджетов [имя (тип)].

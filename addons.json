@@ -3,7 +3,7 @@
 		"enable": true,
 		"name": "Test",
 		"repository": "Test",
-		"images": []
+		"images": [ "1.png", "2.png" ]
 	},
 	{
 		"enable": true,

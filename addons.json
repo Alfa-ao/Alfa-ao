@@ -3,14 +3,12 @@
 		"enable": true,
 		"name": "Test",
 		"repository": "Test",
-		"versions": "latest",
 		"images": []
 	},
 	{
 		"enable": true,
 		"name": "AA_AvatarDamageAlert",
 		"repository": "AA_AvatarDamageAlert",
-		"versions": "latest",
 		"images": [ "AA_AvatarDamageAlert.png" ]
 	}
 ]

@@ -3,7 +3,7 @@
 		"enable": true,
 		"name": "Test",
 		"repository": "Test",
-		"latestTag": null,
+		"latestTag": "v2",
 		"versions": [],
 		"images": [ "1.png", "2.png" ]
 	},

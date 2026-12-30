@@ -17,5 +17,10 @@
 		"repository": "LibreAlchemyV2",
 		"versions": [ "v2.5.1" ],
 		"images": [ "LibreAlchemyV2.png" ]
+	},
+	{
+		"name": "EasyMountFeed",
+		"repository": "EasyMountFeed",
+		"images": [ "EasyMountFeed.png" ]
 	}
 ]

@@ -11,5 +11,11 @@
 		"name": "AA_AvatarDamageAlert",
 		"repository": "AA_AvatarDamageAlert",
 		"images": [ "AA_AvatarDamageAlert.png" ]
+	},
+	{
+		"name": "LibreAlchemyV2",
+		"repository": "LibreAlchemyV2",
+		"versions": [ "^v2.5.1" ],
+		"images": [ "LibreAlchemyV2.png" ]
 	}
 ]

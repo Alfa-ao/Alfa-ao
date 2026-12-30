@@ -15,7 +15,7 @@
 	{
 		"name": "LibreAlchemyV2",
 		"repository": "LibreAlchemyV2",
-		"versions": [ "^v2.5.1" ],
+		"versions": [ ">=2.5.1" ],
 		"images": [ "LibreAlchemyV2.png" ]
 	}
 ]

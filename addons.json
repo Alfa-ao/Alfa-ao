@@ -1,6 +1,6 @@
 [
 	{
-		"enable": true,
+		"enable": false,
 		"name": "Test",
 		"repository": "Test",
 		"versions": ["v3"],
